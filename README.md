@@ -3,7 +3,7 @@ Celda Manufactura
 
 # Sistema de Monitoreo Ciberfísico — Celda de Manufactura (UR5e + PLC S7-1200)
 
-**Laboratorio de Sistemas Ciberfísicos — Celda 1 (`ur5e-01`)**  
+**Laboratorio de Sistemas Ciberfísicos — Celda 1 (`ur5e`)**  
 Integración de telemetría industrial en tiempo real, almacenamiento histórico local/relacional y visualización remota en la nube para una celda robótica de ensamble.
 
 ---
