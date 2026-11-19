@@ -30,7 +30,7 @@ Desarrollar, integrar y validar un sistema de monitoreo ciberfísico capaz de ad
                                                         └────┬──────────┬──────────┬──────────┬────┘
                                                              │          │          │          │
                    ┌─────────────────────────────────────────┘          │          │          │
-                   ▼ (2 Hz)                                             ▼ (2 Hz)   ▼ (60 s)   ▼ (5 s / Excepción)
+                   ▼ (2 Hz)                                             ▼ (2 Hz)   ▼ (60 s)   ▼ (5 s)
       ┌─────────────────────────┐                          ┌────────────────┐ ┌──────────┐ ┌──────────────────────┐
       │ Broker MQTT Local       │                          │ CSV Acumulativo│ │PostgreSQL│ │ Factory View (AVINT) │
       │ Mosquitto (127.0.0.1)   │                          │ mediciones_ur5e│ │  Tabla   │ │ Dashboard: Monitoreo │
