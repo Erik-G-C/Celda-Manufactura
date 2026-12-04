@@ -1,0 +1,2 @@
+31535486c50e0b783f210a0a25b86a39a2b852912acc33cb73245e0a8cd67eae  ./Celda_Monitor_ISO1_Docker.iso
+a588595154695d029b6a7b62da772f1e206aaef5efe82787fa5602ab23c7e5f1  ./Celda_Monitor_ISO2_Publicador_V5.iso
