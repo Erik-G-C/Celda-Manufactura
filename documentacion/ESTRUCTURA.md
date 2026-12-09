@@ -3,12 +3,13 @@
 
 ## Criterio aplicado
 
-El repositorio se reorganizó por tipo de recurso y propósito. Los archivos existentes se trasladaron conservando sus nombres y contenido binario; no se eliminaron versiones ni entregables. El README principal y este índice son documentación de navegación añadida para facilitar el uso del proyecto.
+El repositorio se reorganizó por tipo de recurso y propósito. Los archivos existentes se trasladaron conservando sus nombres y contenido binario; no se eliminaron versiones ni entregables. El README principal renovado y este inventario son documentación de navegación. El README original se conserva íntegro en documentacion/README_PREVIO.md.
 
 ## Correspondencia de archivos
 
 | Archivo original | Nueva ubicación |
 |---|---|
+| README.md original | documentacion/README_PREVIO.md (copia íntegra de referencia) |
 | Publicador_Global_V3.py | src/publicador/Publicador_Global_V3.py |
 | Publicador_Global_V4.py | src/publicador/Publicador_Global_V4.py |
 | Publicador_Global_V5.py | src/publicador/Publicador_Global_V5.py |
