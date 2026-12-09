@@ -1,0 +1,959 @@
+{
+  "path": "/0dbe4131-9c25-4256-8001-04837b61796a",
+  "enableTabletDashboard": false,
+  "displayName": "Monitoreo de Celda v6",
+  "order": 4,
+  "dashboardType": "simple",
+  "enableMobileDashboard": false,
+  "widgets": {
+    "13996642-6652-409a-84be-ba900edd3e62": {
+      "config": {
+        "colorCode": {
+          "defaultColor": "#27b156",
+          "thresholds": [
+            {
+              "color": "#eb3838",
+              "range": "60"
+            },
+            {
+              "color": "#f2dc1a",
+              "range": "85"
+            },
+            {
+              "color": "#27b156",
+              "range": "100"
+            }
+          ]
+        },
+        "header": {
+          "displayIcon": true,
+          "displayTitle": true,
+          "stylingCustomization": {
+            "additionalStyles": {
+              "header": {},
+              "title": {}
+            },
+            "textPlacement": "start"
+          },
+          "title": "OEE Global (%)"
+        },
+        "options": {
+          "displayScale": 2,
+          "gaugeType": "Radial180",
+          "type": "Radial180"
+        },
+        "ranges": {
+          "max": 100,
+          "min": 0,
+          "step": 20
+        },
+        "serviceIntegration": {
+          "appName": "dauju0h3upnc739fhceg",
+          "dataPath": "values.value",
+          "endpoint": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+          "service": "epts",
+          "timeSeriesName": "auto~celda_oee",
+          "timestamp": "latest",
+          "updateInterval": 3000
+        },
+        "skin": "Radial180",
+        "type": "gauge",
+        "variables": {}
+      },
+      "info": {
+        "version": "1.2.0"
+      },
+      "lastUpdated": 1795100000000,
+      "layout": {
+        "h": 6,
+        "minH": 5,
+        "minW": 3,
+        "w": 3,
+        "x": 9,
+        "y": 12
+      },
+      "order": 8,
+      "widgetId": "13996642-6652-409a-84be-ba900edd3e62"
+    },
+    "cb1357e3-c1f5-418c-87df-751fbad32fd7": {
+      "config": {
+        "colorCode": {
+          "defaultColor": "#27b156",
+          "thresholds": [
+            {
+              "color": "#27b156",
+              "range": "80"
+            },
+            {
+              "color": "#f2dc1a",
+              "range": "150"
+            },
+            {
+              "color": "#eb3838",
+              "range": "250"
+            }
+          ]
+        },
+        "header": {
+          "displayIcon": true,
+          "displayTitle": true,
+          "stylingCustomization": {
+            "additionalStyles": {
+              "header": {},
+              "title": {}
+            },
+            "textPlacement": "start"
+          },
+          "title": "Potencia UR5e (W)"
+        },
+        "options": {
+          "displayScale": 2,
+          "gaugeType": "Radial180",
+          "type": "Radial180"
+        },
+        "ranges": {
+          "max": 250,
+          "min": 0,
+          "step": 50
+        },
+        "serviceIntegration": {
+          "appName": "dauju0h3upnc739fhceg",
+          "dataPath": "values.value",
+          "endpoint": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+          "service": "epts",
+          "timeSeriesName": "auto~telemetria_potencia_w",
+          "timestamp": "latest",
+          "updateInterval": 2000
+        },
+        "skin": "Radial180",
+        "type": "gauge",
+        "variables": {}
+      },
+      "info": {
+        "version": "1.2.0"
+      },
+      "lastUpdated": 1795100000000,
+      "layout": {
+        "h": 6,
+        "minH": 5,
+        "minW": 3,
+        "w": 4,
+        "x": 8,
+        "y": 0
+      },
+      "order": 2,
+      "widgetId": "cb1357e3-c1f5-418c-87df-751fbad32fd7"
+    },
+    "87c90371-4ff6-4412-8e13-5dcbd35184c0": {
+      "config": {
+        "appearance": {
+          "showGrid": false,
+          "showLegend": true,
+          "showTimeRangeControl": true,
+          "enableDownsampling": true,
+          "lineWidth": 2,
+          "pointsVisibility": "auto",
+          "pointsRadius": 1,
+          "openLegend": true,
+          "colorPalette": "dark",
+          "defaultLineStyle": "line",
+          "precision": 1
+        },
+        "axes": {
+          "xaxes": {
+            "axisLabel": ""
+          },
+          "yaxes": [
+            {
+              "position": "left",
+              "scale": "auto"
+            }
+          ]
+        },
+        "header": {
+          "displayIcon": true,
+          "displayTitle": true,
+          "stylingCustomization": {
+            "additionalStyles": {
+              "header": {},
+              "title": {}
+            },
+            "textPlacement": "start"
+          },
+          "title": "Temperaturas por Junta (°C)"
+        },
+        "series": {
+          "displayType": "specific",
+          "seriesConfiguration": [
+            {
+              "label": "Temp J1",
+              "name": "auto~telemetria_temp_c_0",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            },
+            {
+              "label": "Temp J2",
+              "name": "auto~telemetria_temp_c_1",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            },
+            {
+              "label": "Temp J3",
+              "name": "auto~telemetria_temp_c_2",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            },
+            {
+              "label": "Temp J4",
+              "name": "auto~telemetria_temp_c_3",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            },
+            {
+              "label": "Temp J5",
+              "name": "auto~telemetria_temp_c_4",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            },
+            {
+              "label": "Temp J6",
+              "name": "auto~telemetria_temp_c_5",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            }
+          ]
+        },
+        "serviceIntegration": {
+          "appName": "dauju0h3upnc739fhceg",
+          "endpointDisplayName": "metadata.name",
+          "endpoints": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+          "rangeType": "lastPeriod",
+          "service": "epts",
+          "showLast": 300,
+          "updateInterval": 5000
+        },
+        "type": "multiSeriesChart"
+      },
+      "info": {
+        "version": "1.3.0"
+      },
+      "lastUpdated": 1795100000000,
+      "layout": {
+        "h": 7,
+        "minH": 5,
+        "minW": 4,
+        "w": 6,
+        "x": 6,
+        "y": 18
+      },
+      "order": 10,
+      "widgetId": "87c90371-4ff6-4412-8e13-5dcbd35184c0"
+    },
+    "7050833c-c261-4624-8990-8d0dd48519b2": {
+      "config": {
+        "colorCode": {
+          "defaultColor": "#27b156",
+          "thresholds": [
+            {
+              "color": "#eb3838",
+              "range": "60"
+            },
+            {
+              "color": "#f2dc1a",
+              "range": "85"
+            },
+            {
+              "color": "#27b156",
+              "range": "100"
+            }
+          ]
+        },
+        "header": {
+          "displayIcon": true,
+          "displayTitle": true,
+          "stylingCustomization": {
+            "additionalStyles": {
+              "header": {},
+              "title": {}
+            },
+            "textPlacement": "start"
+          },
+          "title": "Disponibilidad (%)"
+        },
+        "options": {
+          "displayScale": 2,
+          "gaugeType": "Radial180",
+          "type": "Radial180"
+        },
+        "ranges": {
+          "max": 100,
+          "min": 0,
+          "step": 20
+        },
+        "serviceIntegration": {
+          "appName": "dauju0h3upnc739fhceg",
+          "dataPath": "values.value",
+          "endpoint": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+          "service": "epts",
+          "timeSeriesName": "auto~celda_disponibilidad",
+          "timestamp": "latest",
+          "updateInterval": 3000
+        },
+        "skin": "Radial180",
+        "type": "gauge",
+        "variables": {}
+      },
+      "info": {
+        "version": "1.2.0"
+      },
+      "lastUpdated": 1795100000000,
+      "layout": {
+        "h": 6,
+        "minH": 5,
+        "minW": 3,
+        "w": 3,
+        "x": 0,
+        "y": 12
+      },
+      "order": 5,
+      "widgetId": "7050833c-c261-4624-8990-8d0dd48519b2"
+    },
+    "22de39d1-6e61-4e1f-a2c6-abfe67aaef85": {
+      "config": {
+        "colorCode": {
+          "defaultColor": "#27b156",
+          "thresholds": [
+            {
+              "color": "#27b156",
+              "range": "2"
+            },
+            {
+              "color": "#f2dc1a",
+              "range": "3.5"
+            },
+            {
+              "color": "#eb3838",
+              "range": "5"
+            }
+          ]
+        },
+        "header": {
+          "displayIcon": true,
+          "displayTitle": true,
+          "stylingCustomization": {
+            "additionalStyles": {
+              "header": {},
+              "title": {}
+            },
+            "textPlacement": "start"
+          },
+          "title": "Corriente UR5e (A)"
+        },
+        "options": {
+          "displayScale": 2,
+          "gaugeType": "Radial180",
+          "type": "Radial180"
+        },
+        "ranges": {
+          "max": 5,
+          "min": 0,
+          "step": 1
+        },
+        "serviceIntegration": {
+          "appName": "dauju0h3upnc739fhceg",
+          "dataPath": "values.value",
+          "endpoint": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+          "service": "epts",
+          "timeSeriesName": "auto~telemetria_corriente_a",
+          "timestamp": "latest",
+          "updateInterval": 2000
+        },
+        "skin": "Radial180",
+        "type": "gauge",
+        "variables": {}
+      },
+      "info": {
+        "version": "1.2.0"
+      },
+      "lastUpdated": 1795100000000,
+      "layout": {
+        "h": 6,
+        "minH": 5,
+        "minW": 3,
+        "w": 4,
+        "x": 0,
+        "y": 0
+      },
+      "order": 0,
+      "widgetId": "22de39d1-6e61-4e1f-a2c6-abfe67aaef85"
+    },
+    "a6b3e085-bbaa-4fdc-ab88-c27cbe1480d8": {
+      "config": {
+        "appearance": {
+          "showGrid": false,
+          "showLegend": true,
+          "showTimeRangeControl": true,
+          "enableDownsampling": true,
+          "lineWidth": 2,
+          "pointsVisibility": "auto",
+          "pointsRadius": 1,
+          "openLegend": true,
+          "colorPalette": "dark",
+          "defaultLineStyle": "line",
+          "precision": 2
+        },
+        "axes": {
+          "xaxes": {
+            "axisLabel": ""
+          },
+          "yaxes": [
+            {
+              "position": "left",
+              "scale": "auto"
+            }
+          ]
+        },
+        "header": {
+          "displayIcon": true,
+          "displayTitle": true,
+          "stylingCustomization": {
+            "additionalStyles": {
+              "header": {},
+              "title": {}
+            },
+            "textPlacement": "start"
+          },
+          "title": "Posición Articulaciones UR5e (rad)"
+        },
+        "series": {
+          "displayType": "specific",
+          "seriesConfiguration": [
+            {
+              "label": "q_0",
+              "name": "auto~telemetria_q_rad_0",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            },
+            {
+              "label": "q_1",
+              "name": "auto~telemetria_q_rad_1",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            },
+            {
+              "label": "q_2",
+              "name": "auto~telemetria_q_rad_2",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            },
+            {
+              "label": "q_3",
+              "name": "auto~telemetria_q_rad_3",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            },
+            {
+              "label": "q_4",
+              "name": "auto~telemetria_q_rad_4",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            },
+            {
+              "label": "q_5",
+              "name": "auto~telemetria_q_rad_5",
+              "styling": {
+                "graphType": "default"
+              },
+              "valuePath": "values.value",
+              "yaxis": 1
+            }
+          ]
+        },
+        "serviceIntegration": {
+          "appName": "dauju0h3upnc739fhceg",
+          "endpointDisplayName": "metadata.name",
+          "endpoints": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+          "rangeType": "lastPeriod",
+          "service": "epts",
+          "showLast": 300,
+          "updateInterval": 5000
+        },
+        "type": "multiSeriesChart"
+      },
+      "info": {
+        "version": "1.3.0"
+      },
+      "lastUpdated": 1795100000000,
+      "layout": {
+        "h": 7,
+        "minH": 5,
+        "minW": 4,
+        "w": 6,
+        "x": 0,
+        "y": 18
+      },
+      "order": 9,
+      "widgetId": "a6b3e085-bbaa-4fdc-ab88-c27cbe1480d8"
+    },
+    "0f301157-b6c5-48a5-824f-ea19068f3b8b": {
+      "config": {
+        "colorCode": {
+          "defaultColor": "#27b156",
+          "thresholds": [
+            {
+              "color": "#eb3838",
+              "range": "60"
+            },
+            {
+              "color": "#f2dc1a",
+              "range": "85"
+            },
+            {
+              "color": "#27b156",
+              "range": "100"
+            }
+          ]
+        },
+        "header": {
+          "displayIcon": true,
+          "displayTitle": true,
+          "stylingCustomization": {
+            "additionalStyles": {
+              "header": {},
+              "title": {}
+            },
+            "textPlacement": "start"
+          },
+          "title": "Rendimiento (%)"
+        },
+        "options": {
+          "displayScale": 2,
+          "gaugeType": "Radial180",
+          "type": "Radial180"
+        },
+        "ranges": {
+          "max": 100,
+          "min": 0,
+          "step": 20
+        },
+        "serviceIntegration": {
+          "appName": "dauju0h3upnc739fhceg",
+          "dataPath": "values.value",
+          "endpoint": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+          "service": "epts",
+          "timeSeriesName": "auto~celda_rendimiento",
+          "timestamp": "latest",
+          "updateInterval": 3000
+        },
+        "skin": "Radial180",
+        "type": "gauge",
+        "variables": {}
+      },
+      "info": {
+        "version": "1.2.0"
+      },
+      "lastUpdated": 1795100000000,
+      "layout": {
+        "h": 6,
+        "minH": 5,
+        "minW": 3,
+        "w": 3,
+        "x": 3,
+        "y": 12
+      },
+      "order": 6,
+      "widgetId": "0f301157-b6c5-48a5-824f-ea19068f3b8b"
+    },
+    "d377ac06-e491-4fca-a1c3-4df05099cf1f": {
+      "config": {
+        "appearance": {
+          "enableScaling": false
+        },
+        "content": "<div style='display:grid;grid-template-columns:repeat(6,1fr);gap:10px;padding:12px;height:100%;align-items:center;font-family:sans-serif;'>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Banda Cámara (Q0.2)</div>\n    <div style='font-size:14px;font-weight:bold;color:#4CAF50;'>${ @if (celda.mcam == 1) } ACTIVA ${ #else } <span style='color:#9e9e9e;'>DETENIDA</span> ${ /if }</div>\n  </div>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Banda Almacén (Q0.3)</div>\n    <div style='font-size:14px;font-weight:bold;color:#4CAF50;'>${ @if (celda.malm == 1) } ACTIVA ${ #else } <span style='color:#9e9e9e;'>DETENIDA</span> ${ /if }</div>\n  </div>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Sensores (I0.0 - I0.3)</div>\n    <div style='font-size:12px;font-weight:bold;color:#e0e0e0;'>Cam:${ celda.scam } | A1:${ celda.sa1 } | A2:${ celda.sa2 } | A3:${ celda.sa3 }</div>\n  </div>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Piezas Totales</div>\n    <div style='font-size:16px;font-weight:bold;color:#29b6f6;'>${ celda.piezas_totales }</div>\n  </div>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Ciclos Completados</div>\n    <div style='font-size:16px;font-weight:bold;color:#4CAF50;'>${ celda.ciclos }</div>\n  </div>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Conteo Paros E-Stop</div>\n    <div style='font-size:15px;font-weight:bold;color:#4CAF50;'>${ @if (celda.paros > 0) } <span style='color:#ff9800;'>⚠ ${ celda.paros } veces</span> ${ #else } 0 veces ${ /if }</div>\n  </div>\n</div>",
+        "header": {
+          "displayIcon": true,
+          "displayTitle": true,
+          "stylingCustomization": {
+            "additionalStyles": {
+              "header": {},
+              "title": {}
+            },
+            "textPlacement": "start"
+          },
+          "title": "Celda de Manufactura: Bandas, Sensores, Producción y Paros (PLC S7-1200)"
+        },
+        "pollingInterval": 3000,
+        "serviceIntegration": [
+          {
+            "fieldName": "celda",
+            "appName": "dauju0h3upnc739fhceg",
+            "endpointsCardinality": "single",
+            "endpointId": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+            "endpointSelectionType": "single",
+            "endpoint": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+            "source": "telemetry",
+            "telemetryValues": [
+              {
+                "timeSeriesName": "auto~celda_motor_cam",
+                "valuePath": "values.value",
+                "variableName": "mcam"
+              },
+              {
+                "timeSeriesName": "auto~celda_motor_almacen",
+                "valuePath": "values.value",
+                "variableName": "malm"
+              },
+              {
+                "timeSeriesName": "auto~celda_sensor_cam",
+                "valuePath": "values.value",
+                "variableName": "scam"
+              },
+              {
+                "timeSeriesName": "auto~celda_sensor_alm_1",
+                "valuePath": "values.value",
+                "variableName": "sa1"
+              },
+              {
+                "timeSeriesName": "auto~celda_sensor_alm_2",
+                "valuePath": "values.value",
+                "variableName": "sa2"
+              },
+              {
+                "timeSeriesName": "auto~celda_sensor_alm_3",
+                "valuePath": "values.value",
+                "variableName": "sa3"
+              },
+              {
+                "timeSeriesName": "auto~celda_total_parts_cv",
+                "valuePath": "values.value",
+                "variableName": "piezas_totales"
+              },
+              {
+                "timeSeriesName": "auto~celda_ciclos",
+                "valuePath": "values.value",
+                "variableName": "ciclos"
+              },
+              {
+                "timeSeriesName": "auto~celda_paros_emergencia_total",
+                "valuePath": "values.value",
+                "variableName": "paros"
+              }
+            ],
+            "telemetryService": "epts"
+          }
+        ],
+        "type": "rawHTML"
+      },
+      "info": {
+        "version": "1.2.0"
+      },
+      "lastUpdated": 1795458857751,
+      "layout": {
+        "h": 3,
+        "minH": 2,
+        "minW": 6,
+        "w": 12,
+        "x": 0,
+        "y": 9
+      },
+      "order": 4,
+      "widgetId": "d377ac06-e491-4fca-a1c3-4df05099cf1f"
+    },
+    "c1da718f-18fb-4bea-80eb-c2135d4d9f6e": {
+      "config": {
+        "colorCode": {
+          "defaultColor": "#27b156",
+          "thresholds": [
+            {
+              "color": "#eb3838",
+              "range": "60"
+            },
+            {
+              "color": "#f2dc1a",
+              "range": "85"
+            },
+            {
+              "color": "#27b156",
+              "range": "100"
+            }
+          ]
+        },
+        "header": {
+          "displayIcon": true,
+          "displayTitle": true,
+          "stylingCustomization": {
+            "additionalStyles": {
+              "header": {},
+              "title": {}
+            },
+            "textPlacement": "start"
+          },
+          "title": "Calidad (%)"
+        },
+        "options": {
+          "displayScale": 2,
+          "gaugeType": "Radial180",
+          "type": "Radial180"
+        },
+        "ranges": {
+          "max": 100,
+          "min": 0,
+          "step": 20
+        },
+        "serviceIntegration": {
+          "appName": "dauju0h3upnc739fhceg",
+          "dataPath": "values.value",
+          "endpoint": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+          "service": "epts",
+          "timeSeriesName": "auto~celda_calidad",
+          "timestamp": "latest",
+          "updateInterval": 3000
+        },
+        "skin": "Radial180",
+        "type": "gauge",
+        "variables": {}
+      },
+      "info": {
+        "version": "1.2.0"
+      },
+      "lastUpdated": 1795100000000,
+      "layout": {
+        "h": 6,
+        "minH": 5,
+        "minW": 3,
+        "w": 3,
+        "x": 6,
+        "y": 12
+      },
+      "order": 7,
+      "widgetId": "c1da718f-18fb-4bea-80eb-c2135d4d9f6e"
+    },
+    "83b79812-d3c2-435a-8adf-f688fe75cf0f": {
+      "config": {
+        "appearance": {
+          "enableScaling": false
+        },
+        "content": "<div style='display:grid;grid-template-columns:repeat(6,1fr);gap:10px;padding:12px;height:100%;align-items:center;font-family:sans-serif;'>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Gateway / PLC</div>\n    <div style='font-size:13px;font-weight:bold;color:#4CAF50;'>${ @if (sys.gw == 1) } GW: ON ${ #else } <span style='color:#ff5252;'>GW: OFF</span> ${ /if } | ${ @if (sys.plc == 1) } PLC: ON ${ #else } <span style='color:#ff5252;'>PLC: OFF</span> ${ /if }</div>\n  </div>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Disponibilidad (RTDE)</div>\n    <div style='font-size:14px;font-weight:bold;color:#4CAF50;'>${ @if (sys.conn == 1) } CONECTADO ${ #else } <span style='color:#ff5252;'>DESCONECTADO</span> ${ /if }</div>\n  </div>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Rendimiento (Speed)</div>\n    <div style='font-size:14px;font-weight:bold;color:#4CAF50;'>${ sys.speed }</div>\n  </div>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Estado del Robot</div>\n    <div style='font-size:14px;font-weight:bold;color:#4CAF50;'>${ @if (sys.rmode == 7) } RUNNING ${ #elif (sys.rmode == 5) } IDLE ${ #elif (sys.rmode == 3) } <span style='color:#ff5252;'>POWER_OFF</span> ${ #elif (sys.rmode == 1) } <span style='color:#ff9800;'>CONFIRM_SAFETY</span> ${ #else } MODO ${ sys.rmode } ${ /if }</div>\n  </div>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Estado del Programa</div>\n    <div style='font-size:14px;font-weight:bold;color:#4CAF50;'>${ @if (sys.rstate == 2) } PLAYING ${ #elif (sys.rstate == 1) } <span style='color:#ff5252;'>STOPPED</span> ${ #elif (sys.rstate == 4) } <span style='color:#ff9800;'>PAUSED</span> ${ #elif (sys.rstate == 0) } <span style='color:#ff5252;'>STOPPING</span> ${ #else } ESTADO ${ sys.rstate } ${ /if }</div>\n  </div>\n  <div style='background:#23272e;border:1px solid #3c424d;border-radius:8px;padding:10px;text-align:center;'>\n    <div style='font-size:12px;color:#aaa;margin-bottom:6px;'>Seguridad / E-Stop</div>\n    <div style='font-size:13px;font-weight:bold;color:#4CAF50;'>${ @if (sys.estop == 1 || sys.smode == 6 || sys.smode == 7) } <span style='color:#ff5252;background:rgba(255,82,82,0.15);padding:2px 6px;border-radius:4px;border:1px solid #ff5252;'>⚠ PARO ACTIVO</span> ${ #elif (sys.smode == 3 || sys.smode == 5) } <span style='color:#ff9800;'>⚠ PARO SEGURIDAD</span> ${ #elif (sys.smode == 1) } NORMAL ${ #else } ALERTA (${ sys.smode }) ${ /if }</div>\n  </div>\n</div>",
+        "header": {
+          "displayIcon": true,
+          "displayTitle": true,
+          "stylingCustomization": {
+            "additionalStyles": {
+              "header": {},
+              "title": {}
+            },
+            "textPlacement": "start"
+          },
+          "title": "Estado de Conectividad y Seguridad"
+        },
+        "pollingInterval": 3000,
+        "serviceIntegration": [
+          {
+            "fieldName": "sys",
+            "appName": "dauju0h3upnc739fhceg",
+            "endpointsCardinality": "single",
+            "endpointId": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+            "endpointSelectionType": "single",
+            "endpoint": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+            "source": "telemetry",
+            "telemetryValues": [
+              {
+                "timeSeriesName": "auto~bridge_online",
+                "valuePath": "values.value",
+                "variableName": "gw"
+              },
+              {
+                "timeSeriesName": "auto~plc_online",
+                "valuePath": "values.value",
+                "variableName": "plc"
+              },
+              {
+                "timeSeriesName": "auto~conector_online",
+                "valuePath": "values.value",
+                "variableName": "conn"
+              },
+              {
+                "timeSeriesName": "auto~telemetria_speed_scaling",
+                "valuePath": "values.value",
+                "variableName": "speed"
+              },
+              {
+                "timeSeriesName": "auto~estado_robot_mode_valor",
+                "valuePath": "values.value",
+                "variableName": "rmode"
+              },
+              {
+                "timeSeriesName": "auto~estado_runtime_state_valor",
+                "valuePath": "values.value",
+                "variableName": "rstate"
+              },
+              {
+                "timeSeriesName": "auto~estado_safety_mode_valor",
+                "valuePath": "values.value",
+                "variableName": "smode"
+              },
+              {
+                "timeSeriesName": "auto~celda_paro_emergencia",
+                "valuePath": "values.value",
+                "variableName": "estop"
+              }
+            ],
+            "telemetryService": "epts"
+          }
+        ],
+        "type": "rawHTML"
+      },
+      "info": {
+        "version": "1.2.0"
+      },
+      "lastUpdated": 1795100000000,
+      "layout": {
+        "h": 3,
+        "minH": 2,
+        "minW": 6,
+        "w": 12,
+        "x": 0,
+        "y": 6
+      },
+      "order": 3,
+      "widgetId": "83b79812-d3c2-435a-8adf-f688fe75cf0f"
+    },
+    "e1139d33-e02f-4f5a-be8e-aa55f037e7b7": {
+      "config": {
+        "colorCode": {
+          "defaultColor": "#27b156",
+          "thresholds": [
+            {
+              "color": "#27b156",
+              "range": "40"
+            },
+            {
+              "color": "#f2dc1a",
+              "range": "50"
+            },
+            {
+              "color": "#eb3838",
+              "range": "65"
+            }
+          ]
+        },
+        "header": {
+          "displayIcon": true,
+          "displayTitle": true,
+          "stylingCustomization": {
+            "additionalStyles": {
+              "header": {},
+              "title": {}
+            },
+            "textPlacement": "start"
+          },
+          "title": "Temp. Máx. Juntas (°C)"
+        },
+        "options": {
+          "displayScale": 2,
+          "gaugeType": "Radial180",
+          "type": "Radial180"
+        },
+        "ranges": {
+          "max": 65,
+          "min": 15,
+          "step": 10
+        },
+        "serviceIntegration": {
+          "appName": "dauju0h3upnc739fhceg",
+          "dataPath": "values.value",
+          "endpoint": "1ba9d87c-eb66-43be-b26c-4da0f1001cc3",
+          "service": "epts",
+          "timeSeriesName": "auto~telemetria_temp_max_c",
+          "timestamp": "latest",
+          "updateInterval": 2000
+        },
+        "skin": "Radial180",
+        "type": "gauge",
+        "variables": {}
+      },
+      "info": {
+        "version": "1.2.0"
+      },
+      "lastUpdated": 1795100000000,
+      "layout": {
+        "h": 6,
+        "minH": 5,
+        "minW": 3,
+        "w": 4,
+        "x": 4,
+        "y": 0
+      },
+      "order": 1,
+      "widgetId": "e1139d33-e02f-4f5a-be8e-aa55f037e7b7"
+    }
+  },
+  "configuration": {},
+  "displayTitle": true,
+  "title": "",
+  "isTopLevel": true,
+  "displayDescription": true,
+  "icons": {
+    "default": {
+      "path": "/img/dashboard/grey.svg",
+      "type": "default"
+    },
+    "hover": {
+      "path": "/img/dashboard/grey.svg",
+      "type": "hover"
+    },
+    "selected": {
+      "path": "/img/dashboard/grey.svg",
+      "type": "selected"
+    }
+  },
+  "titleConfig": {
+    "metadataService": "epr",
+    "template": "<div>${params.name}</div>",
+    "templateType": "Static",
+    "variables": [
+      {
+        "assetField": "name",
+        "defaultValue": "name",
+        "metadataAttribute": "metadata.name",
+        "name": "name"
+      }
+    ]
+  },
+  "sidebarTitle": "Monitoreo Celda v5",
+  "description": "Velocímetros, OEE, seguridad E-Stop, bandas, sensores, piezas totales y cinemática UR5e",
+  "dashboardResourceId": "dashboard:097d1d6f-f129-41dc-8526-5aed5faee10e"
+}
