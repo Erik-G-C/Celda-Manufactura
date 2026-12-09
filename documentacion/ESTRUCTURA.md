@@ -37,7 +37,7 @@ El repositorio se reorganizó por tipo de recurso y propósito. Los archivos exi
 
 ## Resumen
 
-- **24 archivos preexistentes** reubicados.
+- **25 archivos preexistentes** conservados y reubicados.
 - **0 archivos preexistentes eliminados.**
 - Los archivos de código, documentos, imágenes, proyectos de automatización, ZIP, ISO y hashes conservan sus datos originales.
 - Se añadieron un README principal renovado y dos documentos de navegación.
