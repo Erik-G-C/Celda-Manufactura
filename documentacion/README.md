@@ -32,3 +32,8 @@ Esta sección reúne los documentos del sistema de monitoreo ciberfísico de la 
 ## Inventario y organización
 
 Consulta [ESTRUCTURA.md](ESTRUCTURA.md) para ver el árbol final y la correspondencia de los archivos con sus nuevas ubicaciones.
+
+
+## Versión anterior del README
+
+- [README original previo a la reorganización](README_PREVIO.md), conservado como referencia histórica.
