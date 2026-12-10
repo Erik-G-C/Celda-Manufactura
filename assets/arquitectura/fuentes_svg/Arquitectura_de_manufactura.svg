@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+<marker id="fl" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2A44"/></marker>
+<marker id="fd" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A5C99"/></marker>
+<filter id="sombra" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1F2A44" flood-opacity="0.18"/></filter>
+</defs>
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<text x="800.0" y="58" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="32" font-weight="700" fill="#1F2A44" text-anchor="middle" >ARQUITECTURA DEL SISTEMA DE MONITOREO</text>
+<text x="800.0" y="92" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="17" font-weight="400" fill="#51607A" text-anchor="middle" >Celda de manufactura UR5e + PLC Siemens S7-1200 · Conector Edge de solo lectura</text>
+<rect x="40" y="125" width="380" height="665" rx="18" fill="#EEF4F8" stroke="#9FB6C8" stroke-width="2" />
+<text x="230" y="161" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="16" font-weight="700" fill="#2C4A66" text-anchor="middle" >CELDA DE MANUFACTURA</text>
+<text x="230" y="183" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" font-weight="400" fill="#51607A" text-anchor="middle" >Zona OT · 192.168.0.0/24</text>
+<rect x="70" y="200" width="320" height="115" rx="14" fill="#FFFFFF" stroke="#5E87A8" stroke-width="2" filter="url(#sombra)"/>
+<text x="230" y="238" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="20" font-weight="700" fill="#1F2A44" text-anchor="middle" >Robot UR5e</text>
+<text x="230" y="266" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >Universal Robots · 192.168.0.14</text>
+<text x="230" y="288" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >PolyScope 5.14.3 · pinza Robotiq</text>
+<rect x="70" y="385" width="320" height="115" rx="14" fill="#FFFFFF" stroke="#5E87A8" stroke-width="2" filter="url(#sombra)"/>
+<text x="230" y="423" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="20" font-weight="700" fill="#1F2A44" text-anchor="middle" >PLC Siemens S7-1200</text>
+<text x="230" y="451" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >CPU 1214C · 192.168.0.10</text>
+<text x="230" y="473" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >Bandas, sensores y contadores</text>
+<rect x="70" y="590" width="320" height="115" rx="14" fill="#FFFFFF" stroke="#5E87A8" stroke-width="2" filter="url(#sombra)"/>
+<text x="230" y="628" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="20" font-weight="700" fill="#1F2A44" text-anchor="middle" >Cámara Cognex In-Sight 2801</text>
+<text x="230" y="656" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >192.168.0.11</text>
+<text x="230" y="678" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >Inspección óptica vía PLC</text>
+<path d="M230,318 V382" fill="none" stroke="#7A5C99" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#fd)" marker-start="url(#fd)"/>
+<text x="246" y="354" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" font-weight="600" fill="#7A5C99" text-anchor="start" >PROFINET IO</text>
+<path d="M230,590 V500" fill="none" stroke="#7A5C99" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#fd)"/>
+<text x="246" y="552" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" font-weight="600" fill="#7A5C99" text-anchor="start" >PROFINET</text>
+<rect x="560" y="125" width="500" height="665" rx="18" fill="#EAF5F2" stroke="#86B8AE" stroke-width="2" />
+<text x="810" y="161" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="16" font-weight="700" fill="#235E55" text-anchor="middle" >SERVIDOR DE OPERACIONES (EDGE)</text>
+<text x="810" y="183" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" font-weight="400" fill="#51607A" text-anchor="middle" >Normalización al esquema UNS</text>
+<rect x="600" y="200" width="420" height="150" rx="14" fill="#FFFFFF" stroke="#3E8E7E" stroke-width="2.5" filter="url(#sombra)"/>
+<text x="810" y="238" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="20" font-weight="700" fill="#1F2A44" text-anchor="middle" >Conector Publicador_Global_V5</text>
+<text x="810" y="264" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >Python · extracción de solo lectura</text>
+<text x="810" y="296" font-family="'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#235E55" text-anchor="middle" >itesm/puebla/lab-cps/celda1/ur5e-01/…</text>
+<text x="810" y="326" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#51607A" text-anchor="middle" >OEE · paros de emergencia · robot sin movimiento</text>
+<path d="M630,350 V600" fill="none" stroke="#1F2A44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M630,430 H660" fill="none" stroke="#1F2A44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#fl)"/>
+<rect x="660" y="395" width="360" height="70" rx="12" fill="#FFFFFF" stroke="#3E8E7E" stroke-width="2" filter="url(#sombra)"/>
+<text x="840" y="425" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="17.5" font-weight="700" fill="#1F2A44" text-anchor="middle" >Broker MQTT local (Mosquitto)</text>
+<text x="840" y="449" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#51607A" text-anchor="middle" >Puerto 1883 · telemetría a 2 Hz</text>
+<path d="M630,530 H660" fill="none" stroke="#1F2A44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#fl)"/>
+<rect x="660" y="495" width="360" height="70" rx="12" fill="#FFFFFF" stroke="#3E8E7E" stroke-width="2" filter="url(#sombra)"/>
+<text x="840" y="525" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="17.5" font-weight="700" fill="#1F2A44" text-anchor="middle" >PostgreSQL</text>
+<text x="840" y="549" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#51607A" text-anchor="middle" >public.mediciones_ur5e · inserción cada 60 s</text>
+<path d="M630,630 H660" fill="none" stroke="#1F2A44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#fl)"/>
+<rect x="660" y="595" width="360" height="70" rx="12" fill="#FFFFFF" stroke="#3E8E7E" stroke-width="2" filter="url(#sombra)"/>
+<text x="840" y="625" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="17.5" font-weight="700" fill="#1F2A44" text-anchor="middle" >Archivos CSV</text>
+<text x="840" y="649" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#51607A" text-anchor="middle" >mediciones · eventos MQTT · eventos Factory View</text>
+<rect x="600" y="690" width="420" height="70" rx="12" fill="#DCEEE9" stroke="#86B8AE" stroke-width="1.5" />
+<text x="810" y="718" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#235E55" text-anchor="middle" >Despliegue con Docker Compose</text>
+<text x="810" y="742" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#235E55" text-anchor="middle" >Mosquitto · PostgreSQL · pgAdmin · conector</text>
+<rect x="1200" y="125" width="360" height="665" rx="18" fill="#F3EEF8" stroke="#B5A1CC" stroke-width="2" />
+<text x="1380" y="161" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="16" font-weight="700" fill="#5A3E7A" text-anchor="middle" >SUPERVISIÓN REMOTA</text>
+<text x="1380" y="183" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" font-weight="400" fill="#51607A" text-anchor="middle" >Nube Avint</text>
+<rect x="1230" y="200" width="300" height="200" rx="14" fill="#FFFFFF" stroke="#7A5C99" stroke-width="2.5" filter="url(#sombra)"/>
+<text x="1380" y="238" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="20" font-weight="700" fill="#1F2A44" text-anchor="middle" >Factory View (Avint)</text>
+<text x="1380" y="268" font-family="'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#5A3E7A" text-anchor="middle" >mqtt.avint.kaatech.com:1883</text>
+<text x="1380" y="300" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >Telemetría cada 5 s</text>
+<text x="1380" y="324" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >Eventos y paros de forma inmediata</text>
+<text x="1380" y="348" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >Heartbeat cada 30 s</text>
+<path d="M1380,400 V470" fill="none" stroke="#1F2A44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#fl)"/>
+<rect x="1230" y="470" width="300" height="200" rx="14" fill="#FFFFFF" stroke="#7A5C99" stroke-width="2.5" filter="url(#sombra)"/>
+<text x="1380" y="508" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="20" font-weight="700" fill="#1F2A44" text-anchor="middle" >Dashboard de monitoreo</text>
+<text x="1380" y="548" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >Variables del UR5e</text>
+<text x="1380" y="576" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >Estado de la celda y producción</text>
+<text x="1380" y="604" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >OEE global</text>
+<text x="1380" y="632" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#51607A" text-anchor="middle" >Paro de emergencia y alertas</text>
+<path d="M390,257 H600" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#fl)"/>
+<text x="490" y="232" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" font-weight="700" fill="#1F2A44" text-anchor="middle" >RTDE · 50 Hz</text>
+<text x="490" y="280" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="400" fill="#51607A" text-anchor="middle" >puerto 30004</text>
+<path d="M390,442 H490 V310 H600" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#fl)"/>
+<text x="490" y="468" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" font-weight="700" fill="#1F2A44" text-anchor="middle" >Snap7 · 2 Hz</text>
+<text x="490" y="488" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="400" fill="#51607A" text-anchor="middle" >S7comm</text>
+<path d="M1020,275 H1230" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#fl)"/>
+<text x="1125" y="250" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" font-weight="700" fill="#1F2A44" text-anchor="middle" >MQTT · QoS 1</text>
+<text x="1125" y="298" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="400" fill="#51607A" text-anchor="middle" >cada 5 s</text>
+<path d="M360,838 H430" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#fl)"/>
+<text x="442" y="843" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#1F2A44" text-anchor="start" >Lectura y publicación de datos</text>
+<path d="M760,838 H830" fill="none" stroke="#7A5C99" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#fd)"/>
+<text x="842" y="843" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="400" fill="#1F2A44" text-anchor="start" >Intercambio de control e inspección</text>
+<text x="800.0" y="878" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="400" fill="#51607A" text-anchor="middle" >El conector no escribe en el UR5e ni en el PLC: el flujo hacia el servidor es unidireccional.</text>
+</svg>

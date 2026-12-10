@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1152 920" width="1152" height="920">
+<defs>
+<marker id="mk" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker>
+<marker id="mp" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B2A9E"/></marker>
+<filter id="sombra" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1F2A44" flood-opacity="0.18"/></filter>
+</defs>
+<rect width="1152" height="920" fill="#FFFFFF"/>
+<rect x="8" y="8" width="1136" height="904" rx="22" fill="#F4F7FB" stroke="#C9D4E3" stroke-width="2" />
+<text x="576.0" y="58" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="25" font-weight="500" fill="#1F2A44" text-anchor="middle" >DIAGRAMA DE ARQUITECTURA</text>
+<rect x="125" y="98" width="227" height="109" rx="12" fill="#F1F1F1" stroke="#B5B5B5" stroke-width="1.5" filter="url(#sombra)"/>
+<text x="150" y="140" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="21" font-weight="400" fill="#6B6B6B" text-anchor="start" >•  Ciclos</text>
+<text x="150" y="172" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="21" font-weight="400" fill="#6B6B6B" text-anchor="start" >•  Movimiento</text>
+<text x="168" y="200" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="21" font-weight="400" fill="#6B6B6B" text-anchor="start" >de bandas</text>
+<rect x="381" y="98" width="656" height="118" rx="12" fill="#E3EDF7" stroke="#7E9CB8" stroke-width="1.5" />
+<text x="399" y="134" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="700" fill="#1F2A44" text-anchor="start" >Estado de la máquina</text>
+<rect x="839" y="118" width="167" height="32" rx="8" fill="#F2F8FF" stroke="#A9C3DC" stroke-width="1" />
+<text x="922.5" y="140" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="16" font-weight="400" fill="#1F2A44" text-anchor="middle" >Consumo</text>
+<rect x="414" y="165" width="152" height="32" rx="8" fill="#F2F8FF" stroke="#A9C3DC" stroke-width="1" />
+<text x="490.0" y="187" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="16" font-weight="400" fill="#1F2A44" text-anchor="middle" >Estado</text>
+<rect x="583" y="165" width="243" height="32" rx="8" fill="#F2F8FF" stroke="#A9C3DC" stroke-width="1" />
+<text x="704.5" y="187" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="16" font-weight="400" fill="#1F2A44" text-anchor="middle" >Velocidades</text>
+<rect x="839" y="165" width="167" height="32" rx="8" fill="#F2F8FF" stroke="#A9C3DC" stroke-width="1" />
+<text x="922.5" y="187" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="16" font-weight="400" fill="#1F2A44" text-anchor="middle" >Posición</text>
+<rect x="1050" y="170" width="84" height="48" rx="8" fill="#FFFFFF" stroke="#C9C9C9" stroke-width="1.2" />
+<text x="1063" y="189" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#1F2A44" text-anchor="start" >•  Sí/No</text>
+<text x="1063" y="208" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#1F2A44" text-anchor="start" >•  PC</text>
+<rect x="287" y="265" width="764" height="152" rx="12" fill="#E3EDF7" stroke="#7E9CB8" stroke-width="1.5" />
+<rect x="357" y="310" width="210" height="88" rx="10" fill="#F08C86" stroke="#B04A45" stroke-width="1.8" filter="url(#sombra)"/>
+<text x="462" y="362" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="700" fill="#6E1D1A" text-anchor="middle" >PLC</text>
+<rect x="582" y="310" width="211" height="72" rx="10" fill="#AEDBA5" stroke="#4F8F46" stroke-width="1.8" filter="url(#sombra)"/>
+<text x="687" y="355" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="700" fill="#1F5A1B" text-anchor="middle" >UR</text>
+<rect x="808" y="310" width="210" height="72" rx="10" fill="#AEDBA5" stroke="#4F8F46" stroke-width="1.8" filter="url(#sombra)"/>
+<text x="913" y="355" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="700" fill="#1F5A1B" text-anchor="middle" >CAM</text>
+<path d="M462,310 V236 H238 V210" fill="none" stroke="#1F3A5F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<path d="M687,310 V219" fill="none" stroke="#1F3A5F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<path d="M913,310 V236 H1092 V221" fill="none" stroke="#1F3A5F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
+<rect x="97" y="466" width="954" height="135" rx="12" fill="#E3EDF7" stroke="#7E9CB8" stroke-width="1.5" />
+<text x="112" y="492" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="17" font-weight="700" fill="#1F2A44" text-anchor="start" >Hardware y comunicación</text>
+<rect x="131" y="511" width="284" height="56" rx="10" fill="#F1F1F1" stroke="#B5B5B5" stroke-width="1.5" filter="url(#sombra)"/>
+<text x="273" y="547" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="21" font-weight="400" fill="#3A3A3A" text-anchor="middle" >IO Link</text>
+<rect x="431" y="511" width="286" height="70" rx="10" fill="#F08C86" stroke="#B04A45" stroke-width="1.8" filter="url(#sombra)"/>
+<text x="574" y="554" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="700" fill="#6E1D1A" text-anchor="middle" >PC</text>
+<rect x="733" y="511" width="285" height="70" rx="10" fill="#AEDBA5" stroke="#4F8F46" stroke-width="1.8" filter="url(#sombra)"/>
+<text x="875" y="554" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="700" fill="#1F5A1B" text-anchor="middle" >D.F.</text>
+<path d="M462,398 V437 H913 V382" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M687,382 V437" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308,437 V511" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mp)"/>
+<path d="M462,437 H308" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M876,437 V511" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mp)"/>
+<path d="M273,567 V632 H418 V662" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mp)"/>
+<path d="M574,581 V632 H418" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="97" y="665" width="954" height="215" rx="12" fill="#E3EDF7" stroke="#7E9CB8" stroke-width="1.5" />
+<text x="574" y="704" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="700" fill="#1F2A44" text-anchor="middle" >Plataforma de datos y servicios</text>
+<rect x="131" y="735" width="312" height="92" rx="10" fill="#FFFFFF" stroke="#C9C9C9" stroke-width="1.5" filter="url(#sombra)"/>
+<text x="287" y="790" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="400" fill="#3A3A3A" text-anchor="middle" >Pipelines</text>
+<rect x="460" y="738" width="582" height="40" rx="8" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1.2" filter="url(#sombra)"/>
+<text x="480" y="764" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="15.5" font-weight="700" fill="#1F2A44" text-anchor="start" >•  B.D. REL</text>
+<text x="582" y="764" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="15.5" font-weight="400" fill="#1F2A44" text-anchor="start" >·  Base de datos relacional</text>
+<text x="1020" y="764" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="15.5" font-weight="700" fill="#1F2A44" text-anchor="end" >→  Postgres</text>
+<rect x="460" y="790" width="582" height="40" rx="8" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1.2" filter="url(#sombra)"/>
+<text x="480" y="816" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="15.5" font-weight="700" fill="#1F2A44" text-anchor="start" >•  IO Link</text>
+<text x="582" y="816" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="15.5" font-weight="400" fill="#1F2A44" text-anchor="start" >·  Enlace de datos</text>
+<text x="1020" y="816" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="15.5" font-weight="700" fill="#1F2A44" text-anchor="end" >→  Python</text>
+</svg>
