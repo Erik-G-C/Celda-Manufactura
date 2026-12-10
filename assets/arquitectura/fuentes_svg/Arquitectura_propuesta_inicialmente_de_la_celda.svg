@@ -36,19 +36,17 @@
 <path d="M913,310 V236 H1092 V221" fill="none" stroke="#1F3A5F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mk)"/>
 <rect x="97" y="466" width="954" height="135" rx="12" fill="#E3EDF7" stroke="#7E9CB8" stroke-width="1.5" />
 <text x="112" y="492" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="17" font-weight="700" fill="#1F2A44" text-anchor="start" >Hardware y comunicación</text>
-<rect x="131" y="511" width="284" height="56" rx="10" fill="#F1F1F1" stroke="#B5B5B5" stroke-width="1.5" filter="url(#sombra)"/>
-<text x="273" y="547" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="21" font-weight="400" fill="#3A3A3A" text-anchor="middle" >IO Link</text>
-<rect x="431" y="511" width="286" height="70" rx="10" fill="#F08C86" stroke="#B04A45" stroke-width="1.8" filter="url(#sombra)"/>
-<text x="574" y="554" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="700" fill="#6E1D1A" text-anchor="middle" >PC</text>
-<rect x="733" y="511" width="285" height="70" rx="10" fill="#AEDBA5" stroke="#4F8F46" stroke-width="1.8" filter="url(#sombra)"/>
-<text x="875" y="554" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="700" fill="#1F5A1B" text-anchor="middle" >D.F.</text>
+<rect x="131" y="511" width="369" height="64" rx="10" fill="#F1F1F1" stroke="#B5B5B5" stroke-width="1.5" filter="url(#sombra)"/>
+<text x="315" y="551" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="21" font-weight="400" fill="#3A3A3A" text-anchor="middle" >IO Link</text>
+<rect x="560" y="511" width="458" height="64" rx="10" fill="#F08C86" stroke="#B04A45" stroke-width="1.8" filter="url(#sombra)"/>
+<text x="789" y="552" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="700" fill="#6E1D1A" text-anchor="middle" >PC</text>
 <path d="M462,398 V437 H913 V382" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M687,382 V437" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M308,437 V511" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mp)"/>
-<path d="M462,437 H308" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M876,437 V511" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mp)"/>
-<path d="M273,567 V632 H418 V662" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mp)"/>
-<path d="M574,581 V632 H418" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M462,437 H315" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315,437 V511" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mp)"/>
+<path d="M789,437 V511" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mp)"/>
+<path d="M315,575 V632 H574 V662" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#mp)"/>
+<path d="M789,575 V632 H574" fill="none" stroke="#5B2A9E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="97" y="665" width="954" height="215" rx="12" fill="#E3EDF7" stroke="#7E9CB8" stroke-width="1.5" />
 <text x="574" y="704" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="22" font-weight="700" fill="#1F2A44" text-anchor="middle" >Plataforma de datos y servicios</text>
 <rect x="131" y="735" width="312" height="92" rx="10" fill="#FFFFFF" stroke="#C9C9C9" stroke-width="1.5" filter="url(#sombra)"/>

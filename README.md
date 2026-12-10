@@ -1,5 +1,7 @@
 <div align="center">
 
+  <img src="assets/galeria/Collage_Celda_1920x1080.png" alt="Celda de manufactura: vista general, celda con cámara Cognex, monitoreo con cámaras, tablero del PLC y dashboard" width="100%">
+
   <h1>Celda de Manufactura · Sistema de Monitoreo Ciberfísico</h1>
 
   <p><strong>Integración de un robot colaborativo UR5e y un PLC Siemens S7-1200 para la supervisión, la trazabilidad y el análisis de la operación de una celda de manufactura.</strong></p>
@@ -115,6 +117,12 @@ El conector se encuentra en [`src/publicador/Publicador_Global_V5.py`](src/publi
 | V4 | [`Publicador_Global_V4.py`](src/publicador/Publicador_Global_V4.py) | Iteración intermedia. |
 | **V5** | [`Publicador_Global_V5.py`](src/publicador/Publicador_Global_V5.py) | **Versión final**, incluida en las imágenes ISO y documentada en el manual y la ficha técnica. |
 
+<p align="center">
+  <img src="documentacion/tecnica/Ficha%20t%C3%A9cnica%20-%20Script%20Publicador%20V5.jpeg" alt="Ficha técnica del Publicador Global V5" width="560">
+</p>
+
+<p align="center"><sub>Ficha técnica del Publicador Global V5: red, variables del PLC, OEE y esquema de datos.</sub></p>
+
 El dashboard configurado en Factory View se exporta en [`configuracion/avint/Dashboard_AVINT.json`](configuracion/avint/Dashboard_AVINT.json) (*Monitoreo de Celda*).
 
 ## Entregables y distribución
@@ -158,10 +166,6 @@ El proyecto se presentó en el evento **define X** (Expo Ingenierías, Campus Pu
 - [Póster define X](documentacion/evento_defineX/Poster_defineX_60x90.pdf)
 
 ## Galería
-
-<p align="center">
-  <img src="assets/galeria/Collage_Celda_1920x1080.png" alt="Collage de la celda de manufactura" width="100%">
-</p>
 
 <table>
   <tr>
